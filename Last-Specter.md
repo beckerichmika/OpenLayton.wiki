@@ -1,0 +1,1 @@
+This page is dedicated to the "Professor Layton and the Last Specter" part.
